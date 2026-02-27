@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+body {
+    background-color: #f6f5ff;        
+    color: #333;
+    line-height: 1.6;
+}
+
+
+nav {
+    background-color: #cdb4db;     
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #3a2d4f;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #3a2d4f;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+header {
+    background-color: #bde0fe;        
+    text-align: center;
+    padding: 50px 20px;
+    color: #1d3557;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+
+section {
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+/* Home + About sections */
+.ART {
+    background-color: #e8f8f5;          
+}
+
+
+.gallery {
+    background-color: #fff1e6;        
+}
+
+
+.contact {
+    background-color: #fef6e4;          
+}
+
+
+h2 {
+    margin-bottom: 15px;
+    color: #5a3d5c;
+}
+
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+
+.card {
+    background-color: #fde2e4;          
+    padding: 15px;
+    border-radius: 16px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    color: #5a3d5c;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d6cbd3;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+}
+
+
+button {
+    margin-top: 10px;
+    background-color: #a2d2ff;      
+    color: #1d3557;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #90dbf4;
+}
+
+footer {
+    background-color: #cdb4db;
+    text-align: center;
+    padding: 18px;
+    color: #3a2d4f;
+    margin-top: 40px;
+}
